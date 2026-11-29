@@ -1,0 +1,163 @@
+BACKUP ~PhantomAssassin/backup~ 
+AUTHOR ~q0102030201q~ 
+
+README ~%MOD_FOLDER%/tra/%LANGUAGE%/readme.txt~
+
+VERSION ~v0.6~
+
+AUTO_EVAL_STRINGS
+
+AUTO_TRA ~%MOD_FOLDER%/tra/%s~
+
+
+LANGUAGE  ~Simplified Chinese~	~schinese~  ~PhantomAssassin/tra/schinese/gamepa.tra~                         
+
+BEGIN @1
+
+ACTION_IF GAME_IS ~bgee bg2ee eet~ THEN BEGIN
+INCLUDE ~PhantomAssassin/lib/fl#add_kit_ee.tpa~
+END
+
+//宗派名称(kitlist)
+ADD_KIT ~PhantomAssassin~
+
+//宗派可用武器(clasweap.2da)
+~PhantomAssassin 1 1 1 1 1 1 1 1~
+
+//宗派武器熟练(weapprof.2da)
+~PhantomAssassin 0 2 0 0 2 0 0 2 0 2 2 0 0 2 2 2 0 2 0 0 0 0 2 1 0 1 1 1 1 1 1 3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
+
+//宗派属性要求(abclasrq.2da)
+~PhantomAssassin 10 18 16 13 13 18~
+
+//宗派属性修正(abclsmod.2da)
+~PhantomAssassin 0 0 0 0 0 0~
+
+//宗派转职要求1(abdcdsrq.2da)
+~PhantomAssassin 10 18 16 13 13 18~
+
+//宗派转职要求2(abdcscrq.2da)
+~PhantomAssassin 10 18 16 13 13 18~
+
+//宗派可选阵营(alignmnt.2da)
+~PhantomAssassin 1 1 1 1 1 1 0 0 0~
+
+//宗派可转职业(dualclas.2da)
+~PhantomAssassin 0 0 0 0 0 0~
+
+//特殊能力2da位置(clabdrd)
+~PhantomAssassin\2da\clabpa.2DA~
+
+//适用种族(k_d_h)
+~K_T_H K_T_E K_T_HE~
+
+//禁用物品及职业类型(kitlist)
+~0x00040000 4~
+
+//高等级能力2DA文件名称(ludrd)
+~ft0~
+
+//TOB初始装备
+~*  *  *  BAG29 BAG02 BAG03 BAG04 BAG05 BAG06 BOW19 BRAC06* BOOT01 AMUL21 BRAC15 BELT10 * * * POTN52,5* STAF20~
+ SAY @1
+ SAY @1
+ SAY @2
+
+ACTION_IF GAME_IS ~bgee bg2ee eet~ THEN BEGIN
+ LAF fl#add_kit_ee STR_VAR kit_name = PhantomAssassin END
+END
+
+
+
+//被动技能//
+COPY ~PhantomAssassin/spells/pa#b1.spl~      ~override/pa#b1.spl~
+
+COPY ~PhantomAssassin/spells/pa#b2.spl~      ~override/pa#b2.spl~
+
+//主动技能//
+COPY ~PhantomAssassin/spells/spin#71.spl~      ~override/spin#71.spl~
+SAY NAME1 @781001
+SAY UNIDENTIFIED_DESC @781002
+
+
+COPY ~PhantomAssassin/spells/spin#72.spl~      ~override/spin#72.spl~
+SAY NAME1 @781003
+SAY UNIDENTIFIED_DESC @781004
+
+
+COPY ~PhantomAssassin/spells/spin#73.spl~      ~override/spin#73.spl~
+SAY NAME1 @781005
+SAY UNIDENTIFIED_DESC @781006
+
+COPY ~PhantomAssassin/spells/spin#73a.spl~      ~override/spin#73a.spl~
+
+COPY ~PhantomAssassin/spells/spin#73b.spl~      ~override/spin#73b.spl~
+
+
+COPY ~PhantomAssassin/spells/spin#74.spl~      ~override/spin#74.spl~
+SAY NAME1 @781007
+SAY UNIDENTIFIED_DESC @781008
+
+COPY ~PhantomAssassin/spells/spin#74r.spl~      ~override/spin#74r.spl~
+
+
+COPY ~PhantomAssassin/spells/spin#75.spl~      ~override/spin#75.spl~
+SAY NAME1 @781009
+SAY UNIDENTIFIED_DESC @781010
+
+COPY ~PhantomAssassin/spells/spin#75a.spl~      ~override/spin#75a.spl~
+
+COPY ~PhantomAssassin/spells/spin#75b.spl~      ~override/spin#75b.spl~
+SAY NAME1 @781007
+SAY UNIDENTIFIED_DESC @781008
+
+
+//物品//
+
+COPY ~PhantomAssassin/items/pa#dg1a.itm~       ~override/pa#dg1a.itm~
+SAY NAME2 @782001
+SAY IDENTIFIED_DESC @782002
+
+COPY ~PhantomAssassin/items/pa#dg1b.itm~       ~override/pa#dg1b.itm~
+SAY NAME2 @782003
+SAY IDENTIFIED_DESC @782004
+
+COPY ~PhantomAssassin/items/pa#dg1c.itm~       ~override/pa#dg1c.itm~
+SAY NAME2 @782005
+SAY IDENTIFIED_DESC @782006
+
+COPY ~PhantomAssassin/items/pa#dg1d.itm~       ~override/pa#dg1d.itm~
+SAY NAME2 @782007
+SAY IDENTIFIED_DESC @782008
+
+COPY ~PhantomAssassin/items/pa#dg1e.itm~       ~override/pa#dg1e.itm~
+SAY NAME2 @782009
+SAY IDENTIFIED_DESC @782010
+
+COPY ~PhantomAssassin/items/pa#dg3.itm~       ~override/pa#dg3.itm~
+SAY NAME2 @782011
+SAY IDENTIFIED_DESC @782012
+
+COPY ~PhantomAssassin/items/pa#dg3a.itm~       ~override/pa#dg3a.itm~
+SAY NAME2 @782011
+SAY IDENTIFIED_DESC @782012
+
+COPY ~PhantomAssassin/items/pa#dg3b.itm~       ~override/pa#dg3b.itm~
+SAY NAME2 @782011
+SAY IDENTIFIED_DESC @782012
+
+COPY ~PhantomAssassin/items/pa#dg3c.itm~       ~override/pa#dg3c.itm~
+SAY NAME2 @782011
+SAY IDENTIFIED_DESC @782012
+
+
+
+//2da表格  效果写入//
+
+COPY ~PhantomAssassin/2da~ ~override~
+
+COPY ~PhantomAssassin/eff~ ~override~
+
+COPY ~override/KITLIST.2da~        ~override/KITLIST2.2da~
+COPY ~override/LUABBR.2da~        ~override/LUABBR2.2da~
+
